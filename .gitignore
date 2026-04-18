@@ -1,0 +1,30 @@
+# C/C++ build outputs
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.suo
+*.sln
+*.user
+*.swp
+
+# Arduino IDE
+build/
+*.bin
+*.elf
+*.hex
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Any secret files we might create
+secrets.h
